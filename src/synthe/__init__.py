@@ -16,6 +16,10 @@ from .ts_distro_simulator import TsDistroSimulator  # noqa: F401
 from .diversity_generator import DiversityGenerator  # noqa: F401
 from .synthetictabular import SyntheticTabularSampler
 from .pcarvflsimulator import PCARVFLSimulator, adequacy_report
+from .mixedpcarvflsimulator import (
+    MixedPCARVFLSimulator,
+    mixed_adequacy_report,
+)
 
 __all__ = [
     "AdaptiveHistogramSampler",
@@ -32,4 +36,6 @@ __all__ = [
     "SyntheticTabularSampler",
     "PCARVFLSimulator",
     "adequacy_report",
+    "MixedPCARVFLSimulator",
+    "mixed_adequacy_report",
 ]
