@@ -584,8 +584,8 @@ class DiffusionModel(BaseEstimator):
             batch_weights = []
             for i in range(self.batch_size):
                 t = t_batch[i]
-                x0_i = x0_batch[i : i + 1]
-                xt_i = xt_batch[i : i + 1]
+                x0_i = x0_batch[i: i + 1]
+                xt_i = xt_batch[i: i + 1]
 
                 # Sample from both distributions
                 true_samples = self._sample_true_posterior(
@@ -858,9 +858,9 @@ class DiffusionModel(BaseEstimator):
                 total = 0.0
                 count = 0
                 for i in range(0, len(A), chunk_size):
-                    A_chunk = A[i : i + chunk_size]
+                    A_chunk = A[i: i + chunk_size]
                     for j in range(0, len(B), chunk_size):
-                        B_chunk = B[j : j + chunk_size]
+                        B_chunk = B[j: j + chunk_size]
                         sq_dist = np.sum(
                             (A_chunk[:, None, :] - B_chunk[None, :, :]) ** 2,
                             axis=2,
@@ -908,9 +908,9 @@ class DiffusionModel(BaseEstimator):
                 total = 0.0
                 count = 0
                 for i in range(0, len(A), chunk_size):
-                    A_chunk = A[i : i + chunk_size]
+                    A_chunk = A[i: i + chunk_size]
                     for j in range(0, len(B), chunk_size):
-                        B_chunk = B[j : j + chunk_size]
+                        B_chunk = B[j: j + chunk_size]
                         dist = np.sqrt(
                             np.sum(
                                 (A_chunk[:, None, :] - B_chunk[None, :, :])

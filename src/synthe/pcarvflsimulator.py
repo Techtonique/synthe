@@ -55,19 +55,18 @@ Dependencies
 """
 
 # ── standard library ─────────────────────────────────────────────────────────
+from scipy.stats import ks_2samp, anderson_ksamp
+from sklearn.preprocessing import StandardScaler
+from sklearn.decomposition import PCA
+import optuna
+import numpy as np
 import warnings
 
 warnings.filterwarnings("ignore")
 
 # ── third-party ───────────────────────────────────────────────────────────────
-import numpy as np
-import optuna
 
 optuna.logging.set_verbosity(optuna.logging.WARNING)
-
-from sklearn.decomposition import PCA
-from sklearn.preprocessing import StandardScaler
-from scipy.stats import ks_2samp, anderson_ksamp
 
 
 # ─────────────────────────────────────────────────────────────────────────────

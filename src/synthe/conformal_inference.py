@@ -2,7 +2,11 @@ import nnetsauce as ns
 import numpy as np
 import optuna
 import GPopt as gp
-import unifiedbooster as ub
+
+try:
+    import unifiedbooster as ub
+except Exception as e:
+    print(e)
 
 from sklearn.gaussian_process import GaussianProcessRegressor
 from sklearn.gaussian_process.kernels import Matern, RBF, ConstantKernel as C
